@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual envs
+.venv/
+.venv.*/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Secrets / local config — NEVER commit.
+.env
+.env.*
+.env.local
+.env.local.enc
+.env.*.local
+*.pem
+*.key
+credentials.json
+.msal-cache.json
+
+# Runtime cache dirs
+.prismhr-mcp/
+.simploy-mcp/
+cached-credentials.enc
+
+# Probe outputs may contain UAT PII (client IDs, employee IDs, payroll detail)
+# and must never land in the public repo. Summary stats are fine; raw bodies are not.
+.planning/verified-responses/
+.planning/probe-responses/
+.planning/verification-matrix.json
+.planning/probe-summary.json
+.planning/sweep-*.txt
+.planning/sweep-*.json
+.planning/sweep-*/
+.planning/dogfood-*.txt
+.planning/dogfood-*.json
+.planning/workflow-audit.md
+.planning/field-index.json
+.planning/field-index-summary.md
+.planning/tax-filing-automation-*.md
+.planning/tax-jurisdictions.json
+.planning/scan-*.txt
+.planning/probe-*.txt
+.planning/Simploy-*.pdf
+.planning/multi-client-*.txt
+.planning/corpus-*.json
+.planning/corpus-summary-*.md
+.planning/dogfood-all-readers.txt
+.planning/tax-engine-*.md
+.gitignore.local
+# Audit files reference authorized-services list (tenant-specific).
+.planning/uat-coverage-audit.md
+# Internal business / strategy docs — Simploy-confidential, never public.
+.planning/CEO-BRIEFING.md
+.planning/*-INTERNAL.md
+.planning/marketing.md
+.planning/nico-competitive.md
+.planning/SESSION-SUMMARY.md
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# cc-pilot internal state (not for public repo)
+.cc-pilot/
+
+# Project-internal scratchpads
+scratch/
+tmp/
+
+# mcp-publisher CLI binary (downloaded locally; not a build artifact)
+mcp-publisher
+mcp-publisher.exe
+mcp-publisher.tar.gz
+tmp/
+*.pdf
+.planning/drafts/
+
+# Vertex PDF extraction artifacts (local copy)
+.planning/vertex/
+
+# Local tax rate downloads (third-party data; refresh via refresh_*.py)
+.planning/locals-data/
